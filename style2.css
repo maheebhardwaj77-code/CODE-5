@@ -14,7 +14,6 @@ body{
     background-color: black;
 }
 
-
 .section1 .upper{
     padding:70px 70px
 }
@@ -25,7 +24,7 @@ body{
 }
 
 .section1 .middle{
-    padding: 10px 70px;
+    padding: 10px 70px
 }
 
 .section1 .middle h1{
@@ -35,7 +34,7 @@ body{
 
 .section1 .lower{
     margin-top: -15px;
-    padding: 0 70px;
+    padding: 0 70px
 }
 
 .section1 .lower h1{
@@ -76,6 +75,7 @@ body{
 
 
 .section2 .left h1{
+    font-size: 30px;
     color: white;
 }
 
@@ -83,7 +83,6 @@ body{
     color: rgba(115, 115, 115, 0.788);
     font-size: 18px;
 }
-
 .section2 .right h1{
     font-size: 18px;
     color: rgb(229, 39, 39);
@@ -100,4 +99,27 @@ body{
     background-color: rgb(229, 39, 39);
     color: white;
     font-size: 19px;
+}
+
+@media (max-width: 1024px) {
+    .section2{
+        margin-top: 12vw;
+        padding: 3.8vw 7vw;
+    }
+    .section2 .left h1{
+        font-size: 3vw;
+    }
+    .section2 .left h2{
+        font-size: 1.8vw;
+    }
+    .section2 .right h1{
+        font-size: 1.8vw;
+    }
+    .section2 .right h2{
+        font-size: 2vw;
+    }
+    .section2 .right h2 span{
+        padding: 0.2vw 2vw;
+        font-size: 1.9vw;
+    }
 }
